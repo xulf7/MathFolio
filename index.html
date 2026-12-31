@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>拾题 · 数学错题本</title>
+<meta name="theme-color" content="#10785d">
+<meta name="apple-mobile-web-app-title" content="拾题">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="./touch.png">
+<link rel="icon" href="./touch.png">
+<style id="theme">
+:root{--ink:#203c35;--green:#10785d;--mint:#e3f5ec;--muted:#697e77;--line:#e2e9e4;--paper:#f6f8f4;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}button,select,input{font:inherit;color:inherit}button,select,.date{cursor:pointer}button{border:none;background:transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;font-weight:550;transition:.16s;border-radius:10px;padding:0 12px;min-height:40px;font-size:.94rem;touch-action:manipulation}button:enabled:hover,.date:hover{background:#eef5f1;color:#096c50}button:enabled:active{transform:scale(.98)}button:disabled{cursor:default;opacity:.42}button:focus-visible,.date:focus-within,a:focus-visible{outline:3px solid #ffbc48;outline-offset:2px}svg{flex:none;display:block}.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linejoin:round;stroke-linecap:round}header{border-bottom:1px solid var(--line);background:white}.wrap{width:min(1136px,92%);margin:auto}.row,nav,.brand,.actions,.title,.date,.safe,.btns,.name,.pager{display:flex;align-items:center}.row,nav{justify-content:space-between}nav{height:78px}.brand{gap:10px}.brand b{font-size:1.55rem;letter-spacing:1px;color:#125944}.brand span{margin-left:8px;font-size:.97rem;color:#5c7169;font-weight:500;border-left:1px solid #d4ddd8;padding-left:18px}.actions{gap:12px;color:#425c52}.actions button:last-child{padding-right:6px}.actions .ic{color:#4e7062}.heading{margin:36px 0 24px}.title{gap:23px}h1{position:relative;font-size:2rem;line-height:1.35;letter-spacing:1px;font-weight:750;isolation:isolate}h1:after{content:"";position:absolute;bottom:0px;left:48%;right:-2%;height:10px;z-index:-1;background:#ffda80;border-radius:65% 32% 65% 35%;transform:rotate(-3deg)}.date{gap:9px;color:#324e44;border:1px solid #dbe4de;background:white;border-radius:10px;font-size:.92rem;padding:9px 13px;position:relative;font-weight:530}.date .ic{color:#527368;width:18px;height:18px}.date .ic:last-of-type{width:15px;margin-left:3px}.date input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0}.date input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}.safe{gap:7px;font-size:.87rem;color:#657e73}.safe .ic{width:17px;color:#5c8875}
+main{display:grid;grid-template-columns:1.68fr 1fr;gap:24px;align-items:start;padding-bottom:48px}.card{background:white;border:1px solid #dfe7e0;border-radius:22px;box-shadow:0 4px 14px #25493906,0 2px 4px #25493904;padding:25px;min-width:0}.collection{min-height:608px;display:flex;flex-direction:column}.zone{flex:none;display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative;text-align:center;cursor:pointer;border-radius:16px;background:#f2faf5;outline:2px dashed #a2cdb7;outline-offset:-2px;padding:26px 12px 34px;min-height:391px;transition:background .2s}.zone:hover,.zone.over{background:#ebf8f0;outline-color:#63b08b}.art{width:min(306px,90%);height:auto;margin:0 0 12px}.zone b{font-size:1.26rem;letter-spacing:.3px;line-height:1.6}.zone p{color:var(--muted);font-size:.9rem;margin:6px 0 23px}.btns{justify-content:center;gap:14px}.primary,.secondary{min-height:48px;padding:0 25px;font-size:1rem;border-radius:11px;font-weight:600}.primary{background:var(--green);color:#fff;box-shadow:0 2px 3px #124b3520}.primary:enabled:hover{background:#096448;color:white}.secondary{color:var(--green);background:white;border:1px solid #9bbfaf}.secondary:enabled:hover{background:#f6fffb;border-color:var(--green)}.btns .ic{width:21px;height:21px}.compact{min-height:0;padding:21px}.compact .art,.compact b{display:none}.compact p{order:2;margin:10px 0 0}.listHead{margin:25px 0 0;min-height:36px}.name{gap:10px}h2{font-size:1.16rem;font-weight:680;letter-spacing:.3px}.count{font-size:.85rem;font-weight:600;color:#10785d;line-height:24px;padding:0 10px;border-radius:12px;background:#e2f4e9}.sub{font-size:.88rem;color:var(--muted);padding:0 4px;min-height:34px}.sub .ic{width:17px}.empty{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;color:#82938b;font-size:.94rem;min-height:90px}.empty .ic{width:24px;height:24px;color:#94ac9f;stroke-width:1.5}.item{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding:16px 0}.item:last-child{padding-bottom:0}#list{margin-top:12px}.num{font-variant-numeric:tabular-nums;color:var(--green);font-weight:650}.thumb{max-width:100%;flex:1;height:96px;background:#f6f7f5;padding:4px;min-width:0}.thumb img{width:100%;height:100%;object-fit:contain}.tools{display:flex;gap:2px;align-items:center}.icon{width:36px;min-height:36px;padding:0;color:#547066}.icon .ic{width:18px}.danger:enabled:hover{background:#fff1ee;color:#b94b3c}
+.preview{position:sticky;top:15px;min-height:608px;display:flex;flex-direction:column}.preview .name>.ic{color:var(--green);width:22px;height:22px}.preview .sub{color:#517467}.board{position:relative;display:flex;align-items:center;justify-content:center;border:1px solid #e5ebe5;border-radius:13px;margin-top:15px;background-color:#f1f5f1;background-image:linear-gradient(#809c880a 1px,transparent 1px),linear-gradient(90deg,#809c880a 1px,transparent 1px);background-size:18px 18px;overflow:hidden;height:367px;flex:1 0 367px}.sheet{background:white;box-shadow:0 3px 9px #2847341c,0 0 1px #29473140;max-width:95%;height:auto;display:block;cursor:zoom-in}.board .sheet{width:min(230px,79%)}.pager{position:absolute;inset:0 5px;pointer-events:none;justify-content:space-between}.pager button{pointer-events:auto;background:#fffffff2;border:1px solid #e7ece7;border-radius:50%;width:32px;min-height:32px}.pager button:disabled{opacity:0;pointer-events:none}.paperOpt{margin:23px 0;gap:10px;font-size:.92rem;font-weight:550}.segment{display:flex;background:#f0f4f1;border-radius:9px;padding:3px}.segment button{min-height:33px;font-size:.875rem;color:#667b71;padding:0 12px;border-radius:7px;font-weight:500}.segment button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #153a2725;color:#0b7959;font-weight:650}.download{width:100%;min-height:50px;letter-spacing:.4px}.download:disabled{background:#8fbbae;opacity:1;box-shadow:none}
+dialog{padding:0;max-height:92dvh;width:min(500px,94vw);border:none;box-shadow:0 18px 70px #122b2240;border-radius:20px;color:var(--ink)}dialog::backdrop{background:#112e2763;backdrop-filter:blur(3px)}body:has(dialog[open]){overflow:hidden}.modalHead{padding:16px 20px 13px;position:sticky;top:0;z-index:2;background:white;border-bottom:1px solid var(--line)}#body{padding:20px 24px 24px}.help{line-height:1.75;font-size:.96rem;color:#4e695d}.help b{display:block;color:var(--ink);margin:12px 0 2px}.help b:first-child{margin-top:0}.help button{margin-top:18px}.hist{justify-content:space-between;width:100%;border-bottom:1px solid var(--line);padding:14px 10px}.hist span{color:var(--green)}.dialogBtns{display:flex;gap:12px;margin-top:20px;justify-content:flex-end;align-items:center}.red{background:#b53e32;color:white}#toast{position:fixed;bottom:6vh;left:50%;transform:translateX(-50%);padding:12px 20px;text-align:center;z-index:12;background:#173e33;color:white;box-shadow:0 4px 20px #173e3322;border-radius:12px;width:max-content;max-width:90vw;pointer-events:none;font-size:.94rem}.wide{width:min(840px,96vw)}.wide #body{padding:15px}.viewer{position:relative;background:#edf2ef;padding:12px;border-radius:12px;overflow:auto;max-height:64dvh}.viewer canvas{width:min(100%,43vh);margin:auto;max-width:none}.viewer.zoom canvas{width:1000px;cursor:zoom-out}.viewerBtns{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px}.viewerBtns .primary{min-height:40px;padding:0 16px;font-size:.95rem}.editor{text-align:center;background:#edf1ef;border-radius:10px;line-height:0;padding:12px}#edit{width:auto;max-width:100%;max-height:52dvh;touch-action:none;cursor:crosshair;user-select:none}.instructions{font-size:.9rem;color:var(--muted);text-align:center;margin:10px 0}.editBtns{display:flex;justify-content:center;flex-wrap:wrap;gap:6px}.editBtns button{padding:0 9px}.editBtns .primary{min-height:40px;padding:0 20px}.editBtns .ic{width:18px}.mobile,[hidden]{display:none!important}
+@media(max-width:1020px){main{grid-template-columns:1.45fr 1fr;gap:16px}.card{padding:18px}.segment button{padding:0 9px}.paperOpt{margin:20px 0}.board{flex-basis:387px}.item{gap:7px}.tools{display:grid;grid-template-columns:1fr 1fr}.tools .sub{grid-column:span 2}}
+#pageStatus{font-size:.82rem;font-weight:520;color:#557269;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:752px) and (max-width:910px){
+.wrap{width:95%}main{gap:14px;grid-template-columns:1.4fr 1fr}.card{padding:15px}.segment button{padding:0 7px}.paperOpt{gap:5px}.paperOpt>span{white-space:nowrap}.preview .name{gap:6px}.preview h2{font-size:1.03rem}.board .sheet{width:min(218px,75%)}.preview .sub{font-size:.84rem;gap:5px}.btns button{padding:0 18px}.preview .name>.ic{width:18px}.paperOpt{font-size:.89rem}.art{max-width:88%}.preview .sub{padding:0}.board{flex-basis:373px}
+}
+@media(max-width:751px){.wrap{width:min(94%,620px)}nav{height:64px}.brand svg{width:34px}.brand b{font-size:1.3rem}.brand span{font-size:.86rem;margin:0;padding-left:10px}.actions{gap:3px}.actions button{font-size:.9rem;padding:0 7px}main{grid-template-columns:1fr;gap:16px}.heading{margin:24px 0 18px}h1{font-size:1.55rem}.title{gap:15px}.safe{font-size:.8rem}.card{border-radius:18px;min-height:auto}.zone{padding:18px 8px 23px;min-height:0}.art{width:226px;margin-bottom:5px}.zone b{font-size:1.1rem}.zone p{margin:4px 0 17px;font-size:.84rem}.zone.compact{padding:14px 4px}.compact p{margin:8px 0 0}.listHead{margin-top:16px}.empty{min-height:70px}.preview{position:static}.board{height:310px;flex:0 0 auto;margin-top:10px}.board .sheet{width:196px}.paperOpt{margin:16px 0}.tools{display:flex}.tools .sub{font-size:.82rem}.desk{display:none}.mobile{display:inline!important}.date{padding:7px 9px;font-size:.84rem;gap:6px}.btns{gap:10px}.btns button{font-size:.95rem;min-height:44px;padding:0 19px}.preview:not(.has) .board{display:none}.preview:not(.has) .paperOpt{border-top:1px solid var(--line);margin-top:12px;padding-top:16px}}
+@media(max-width:560px){.wrap{width:92%}.heading{margin:21px 0 16px}.safe{position:absolute;bottom:20px;left:0;width:100%;justify-content:center}body{position:relative;min-height:100vh}main{padding-bottom:70px}.title{width:100%;justify-content:space-between;gap:4px}.brand{gap:6px}.brand span{display:none}.actions button:last-child{font-size:0;gap:0}.actions .ic{width:19px}.actions button:last-child svg{width:21px}.actions{gap:7px}.card{padding:15px}.tools{display:grid}.item{gap:8px}.zone p{font-size:.8rem}.zone b{font-size:1.04rem}.empty{font-size:.84rem;min-height:52px}#list:empty{margin:0}.empty .ic{width:20px}.segment button{padding:0 9px}.paperOpt{gap:4px;font-size:.88rem}.date .ic:last-of-type{margin:0}.btns button{padding:0 15px}.btns{gap:9px}.art{width:210px}.zone{padding-top:14px}.editor{padding:6px}.editBtns button{font-size:.88rem;padding:0 6px;gap:4px}.editBtns .primary{padding:0 12px}.viewerBtns{gap:3px}.viewerBtns .primary{padding:0 10px}.viewerBtns span{font-size:.86rem}h2{font-size:1.06rem}}
+@media(max-width:370px){.segment button{padding:0 6px}.btns button{padding:0 10px}.zone p{font-size:.75rem}.date{font-size:.78rem}h1{font-size:1.35rem}.item{gap:4px}}
+@media(max-width:375px){.preview .name{gap:5px}.preview .sub{font-size:.82rem;gap:4px}.preview .name>.ic{width:18px}}
+@media(pointer:coarse){.pager button{width:38px;min-height:38px}.tools .icon{width:40px;min-height:40px}.editBtns button{min-height:44px}}
+</style></head>
+<body>
+<header><nav class="wrap">
+<div class="brand"><svg viewBox="0 0 46 45" width="43" height="42" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round"><path d="M4 9q10-1 18 5v26Q14 35 4 36Z" fill="#158064" stroke="#158064" stroke-width="3"/><path d="M26 14q7-5 16-5v26q-10 0-16 5Z" fill="#0a644d" stroke="#0a644d" stroke-width="3"/><path d="M10 16l6 2m-6 5 6 2" stroke="#f1fff9" stroke-width="2.5"/><path d="M24 23l2-8L37 2q2-2 6 3l-12 15Z" fill="#ffc558" stroke="white" stroke-width="2.4"/></g></svg><b>拾题</b><span>数学错题本</span></div>
+<div class="actions"><button id="history"><i data-i="history"></i>历史记录</button><button id="help" aria-label="使用帮助"><i data-i="help"></i>使用帮助</button></div>
+</nav></header>
+<div class="wrap">
+<div class="row heading"><div class="title"><h1 id="heading">今日错题</h1><label class="date"><i data-i="calendar"></i><span id="day"></span><i data-i="down"></i><input type="date" id="date" aria-label="选择日期" min="1000-01-01" max="9999-12-31"></label></div><div class="safe"><i data-i="shield"></i><span id="status">照片仅保存在本机</span></div></div>
+<main>
+<section class="card collection">
+<div class="zone" id="zone">
+<svg class="art" viewBox="0 0 340 180" fill="none" aria-hidden="true">
+<ellipse cx="174" cy="164" rx="119" ry="8.5" fill="#dbeee3"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#284c41" stroke-width="2.7">
+<g transform="rotate(-22 95 100)"><path d="M83 136V48l8-17 8 17v88Z" fill="#ffcb5a"/><path d="M83 48l8-17 8 17-4-2-4 3-4-3Z" fill="#ffe4c2"/><path d="M88 38l3-7 3 7Z" fill="#365c4d"/><path d="M92 54v50" stroke="#e79e34"/></g>
+<path d="M91 148 72 80Q70 67 80 67h40q6 0 13 9l6 6h118q10 0 8 12l-13 55Z" fill="#f5b746"/>
+<g transform="rotate(13 217 82)"><rect x="171" y="34" width="87" height="111" rx="6" fill="#9adac4"/><path d="M235 34v113M243 34v113" stroke-width="2" stroke="#45977e"/></g>
+<g transform="rotate(-10 150 75)"><path d="M103 129V28q0-6 6-6h68l21 22v87Z" fill="#fff"/><path d="M177 22v17q0 5 5 5h16" fill="#d9eee3"/><path d="M116 38h34m-34 10h21" stroke="#94bcb0" stroke-width="3"/><path d="M119 86l19-24 12 24Z" stroke="#45957d"/><path d="M133 70q6 6 9 1" stroke="#45957d" stroke-width="1.6"/></g>
+<path d="M149 82q-1-15 4-24l-1-22q0-7 6-4l20 12q10-2 22 0l18-13q6-4 7 2l1 25q8 13 3 29-6 24-42 23t-38-28Z" fill="#fffdf6"/>
+<path d="m158 40 12 8-11 4Zm61-1-11 9 11 4Z" fill="#ffb59c" stroke="none"/>
+<path d="M181 45v7m9-8v8m9-7v6" stroke="#efb549" stroke-width="4"/>
+<path d="M171 69v4m36-4v4" stroke-width="5" stroke="#263f36"/>
+<path d="m186 74 3 2 3-2m-3 2q-2 8-7 3m7-3q2 8 7 3" stroke-width="2.2"/>
+<path d="M159 77h6m48 0h6" stroke="#ffb69f" stroke-width="5"/>
+<path d="m149 72-10-2m10 8-9 2m89-9 10-3m-9 9 9 2" stroke-width="2.2"/>
+<path d="M84 99q-1-7 8-7h169q9 0 7 9l-14 53q-2 8-10 8H102q-10 0-11-9Z" fill="#ffcf63"/>
+<path d="M90 99h169" stroke="#ffe7a2" stroke-width="4"/>
+<path d="M154 98q-1-13 11-13 11 0 10 12-1 8-11 8t-10-7Zm52 0q-1-13 11-13t10 13q-1 7-11 7t-10-7Z" fill="#fffdf6"/>
+<path d="M161 99v4m7-4v4m45-4v4m7-4v4" stroke-width="1.6"/>
+<rect x="146" y="114" width="54" height="28" rx="6" fill="#fffbee" stroke-width="2.4"/>
+<path d="M158 129h10m-5-5v10m15-8h11m-11 6h11" stroke-width="2.8" stroke="#368b70"/>
+<g transform="rotate(14 270 135)"><path d="M241 160l43-58v58Z" fill="#75c6a7"/><path d="m262 149 12-17v17Z" fill="#f2faf5" stroke-width="2"/><path d="M252 155v5m9-4v4m9-5v5m8-4v4" stroke-width="1.6"/></g>
+</g>
+<path d="M35 59q9-1 11-13 1 11 10 13-8 2-10 13-1-11-11-13Zm214-40q9-2 10-12 2 10 10 12-8 2-10 12-1-10-10-12Z" fill="#ffcb56" stroke="#d89e25" stroke-width="1.6"/>
+<path d="m28 111 16-6m-11-5 6 16m249-64 26-6m-20 5q1 10-2 20m12-22q-1 24 9 15M62 131l-8 5m249-44 8-4m-8 11 7 1" stroke="#54a38a" stroke-width="3.7"/>
+<circle cx="84" cy="19" r="3" fill="#76b69b"/><circle cx="302" cy="139" r="3.5" fill="#f2b643"/>
+</g></svg>
+<b><span class="desk">点击或拖拽照片到这里</span><span class="mobile">添加错题照片</span></b>
+<p>每张照片对应一道题，支持批量添加</p>
+<div class="btns"><button class="primary" id="choose"><i data-i="image"></i>选择照片</button><button class="secondary" id="camera"><i data-i="camera"></i>拍照添加</button></div>
+</div>
+<input hidden id="files" type="file" multiple accept="image/*"><input hidden id="snap" type="file" accept="image/*" capture="environment">
+<div class="row listHead"><div class="name"><h2>题目列表</h2><span class="count" id="count">0 题</span></div><button class="sub danger" hidden id="clear"><i data-i="trash"></i>清空</button></div>
+<div id="list"></div><div class="empty" id="empty"><i data-i="stack"></i>添加的错题会显示在这里</div>
+</section>
+<section class="card preview" id="preview">
+<div class="row"><div class="name"><i data-i="file"></i><h2>PDF 预览</h2><span id="pageStatus" aria-live="polite">示例</span></div><button class="sub" id="expand"><i data-i="expand"></i>放大预览</button></div>
+<div class="board"><canvas class="sheet" id="paper" width="630" height="891" aria-label="A4 错题本预览"></canvas><div class="pager" id="pager" hidden><button class="icon" id="prev" aria-label="上一页"><i data-i="left"></i></button><button class="icon" id="next" aria-label="下一页"><i data-i="right"></i></button></div></div>
+<div class="row paperOpt"><span>答题留白</span><div class="segment" id="spaces" role="group" aria-label="每题答题留白"><button data-lines="0">无</button><button data-lines="2">少量</button><button data-lines="4" aria-pressed="true">适中</button><button data-lines="7">充足</button></div></div>
+<button id="download" class="primary download" disabled><i data-i="download"></i>下载 PDF</button>
+</section>
+</main></div>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="row modalHead"><h2 id="modalTitle"></h2><button id="close" class="icon" aria-label="关闭"><i data-i="close"></i></button></div><div id="body"></div></dialog>
+<div id="toast" hidden role="status"></div>
+<script>
+'use strict';
+const originalHTML='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>拾题 · 离线错题本</title>'+document.querySelector('style#theme').outerHTML+'</head><body>'+['header','div.wrap','#modal','#toast'].map(q=>document.querySelector('body > '+q).outerHTML).join('')+'<script>'+document.currentScript.textContent+'<\/script></body></html>';
+const $=id=>document.getElementById(id);
+const paths={
+history:'M3 5v5h5 M3 10a9 9 0 1 1 1 7 M12 7v5l3 2',
+help:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M9 9a3 3 0 1 1 5 2.3c-1.5 1-2 1.2-2 2.7M12 17h.01',
+calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M8 14h.1m4 0h.1m4 0h.1m-8 3h.1m4 0h.1',
+shield:'M12 2q4 3 9 4v5q0 7-9 11-9-4-9-11V6q5-1 9-4Zm-4 10 3 3 5-6',
+down:'M6 9l6 6 6-6',up:'M6 15l6-6 6 6',left:'M15 6l-6 6 6 6',right:'M9 6l6 6-6 6',
+image:'M6 3h12q3 0 3 3v12q0 3-3 3H6q-3 0-3-3V6q0-3 3-3ZM3 17l4-4 4 4 5-6 5 5M10.5 8.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+camera:'M5 7h2l2-3h6l2 3h2q3 0 3 3v8q0 2-3 2H5q-3 0-3-2v-8q0-3 3-3Zm11 6a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+file:'M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8ZM14 2v6h6M8 12h8m-8 4h5',
+expand:'M3 9V4q0-1 1-1h5m6 0h5q1 0 1 1v5M3 15v5q0 1 1 1h5m6 0h5q1 0 1-1v-5',
+download:'M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4',
+stack:'M12 3 2 8l10 5 10-5ZM2 12l10 5 10-5M2 16l10 5 10-5',
+trash:'M3 6h18M9 6V3h6v3M5 6l1 14q0 1 2 1h8q2 0 2-1l1-14m-9 4v7m4-7v7',
+close:'M5 5l14 14M5 19 19 5',crop:'M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14',
+rotate:'M21 4v6h-6m6 0a9 9 0 1 0-1 7',reset:'M3 4v6h6m-6 0a9 9 0 1 1 1 7',
+copy:'M9 9h12v12H9ZM5 15H3V3h12v2',plus:'M5 12h14M12 5v14'
+};
+function icon(id){return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[id]+'"/></svg>'}
+document.querySelectorAll('[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i));
+const pad=n=>String(n).padStart(2,'0');
+function today(){const d=new Date();return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-')}
+function label(k){let [y,m,d]=k.split('-');return y+'年'+Number(m)+'月'+Number(d)+'日'}
+let lastDay=today(),key=lastDay,items=[],lines=4,page=0,pages=[],db,volatile=new Map(),busy=false,version=0,timer;
+function toast(s){clearTimeout(timer);$('toast').textContent=s;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,3400)}
+function show(title,html,wide=false){
+ $('modalTitle').textContent=title;$('body').innerHTML=html;$('modal').className=wide?'wide':'';if(!$('modal').open)$('modal').showModal()
+}
+function closeModal(){$('modal').close()}
+$('close').onclick=closeModal;
+$('modal').onclick=e=>{if(e.target===$('modal')){let b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)closeModal()}};
+$('modal').onclose=()=>{if(!$('modal').open)$('body').replaceChildren()};
+function confirmDelete(i){
+ show(i==null?'清空当天错题？':'删除这道题？','<p>'+(i==null?label(key)+'的 '+items.length+' 道错题都会被删除。':'将删除第 '+(i+1)+' 题。')+'删除后无法恢复。</p><div class="dialogBtns"><button id="cancel">取消</button><button class="red" id="yes">确认删除</button></div>');
+ $('cancel').onclick=closeModal;$('yes').onclick=()=>{closeModal();if(i==null)items=[];else items.splice(i,1);refresh()}
+}
+function lock(flag){busy=flag;for(const id of ['date','choose','camera','history','clear','expand','help'])$(id).disabled=flag;$('download').disabled=flag||!items.length;$('list').inert=flag;$('spaces').inert=flag}
+function openDB(){return new Promise((ok,no)=>{let req=indexedDB.open('shiti-notebook',1);req.onupgradeneeded=()=>req.result.createObjectStore('days');req.onsuccess=()=>ok(req.result);req.onerror=no;req.onblocked=no})}
+function query(op,...args){return new Promise((ok,no)=>{let tx=db.transaction('days',op.startsWith('get')?'readonly':'readwrite');let req=tx.objectStore('days')[op](...args);tx.oncomplete=()=>ok(req.result);tx.onabort=tx.onerror=()=>no(tx.error)})}
+function storageWarning(){ $('status').textContent='未能持久保存，请在关闭前下载 PDF';toast('本机存储不可用或空间不足，请及时下载 PDF') }
+async function save(){
+ const date=key,data={lines,items:items.map(({blob,angle,rect,w,h})=>({blob,angle,rect,w,h}))};
+ volatile.set(date,data);
+ if(!db){storageWarning();return}
+ try{if(data.items.length)await query('put',data,date);else await query('delete',date);
+ if(volatile.get(date)===data)volatile.delete(date);
+ if(!volatile.size)$('status').textContent='照片已保存在本机'
+ }catch{storageWarning()}
+}
+async function switchDay(k){
+ if(busy)return;lock(true);
+ try{
+ let data=volatile.get(k)??(db?await query('get',k):null);let next=[];
+ for(let item of data?.items||[])next.push({...item,thumb:await thumbnail(item)});
+ items=next;lines=data?.lines??4;key=k;page=0;
+ $('day').textContent=label(k);$('heading').textContent=k===today()?'今日错题':'当日错题';refresh(false)
+ }catch{toast('读取失败，请重新打开应用后重试')}
+ finally{$('date').value=key;lock(false)}
+}
+$('date').onclick=()=>{try{$('date').showPicker()}catch{}};
+$('date').onchange=e=>{if(e.target.validity.valid&&e.target.value)switchDay(e.target.value);else e.target.value=key};
+$('history').onclick=async()=>{
+ let keys=[];try{if(db)keys=await query('getAllKeys')}catch{storageWarning()}
+ let dates=[...new Set([today(),...keys,...volatile.keys()])].filter(k=>k===today()||!volatile.has(k)||volatile.get(k).items.length).sort().reverse();
+ show('历史记录','<div id="days"></div>');
+ for(let k of dates){
+ let btn=document.createElement('button');btn.className='hist';btn.textContent=label(k)+(k===today()?'（今天）':'');
+ let tag=document.createElement('span');tag.textContent=k===key?'当前':'';btn.append(tag);btn.onclick=()=>{closeModal();switchDay(k)};$('days').append(btn);
+ let data=volatile.get(k)??(db?await query('get',k).catch(()=>null):null);tag.textContent=(k===key?'当前 · ':'')+(data?.items.length||0)+' 题'
+ }
+ if(dates.length===1)$('days').insertAdjacentHTML('beforeend','<p class="instructions">这里会按日期列出已收集的错题。</p>')
+};
+$('help').onclick=()=>{
+ show('使用帮助','<div class="help"><b>1. 添加照片</b>用手机拍照或从相册多选。电脑上也可以拖入照片，或按 Ctrl / ⌘ + V 粘贴截图。选择设备能打开的图片，推荐 JPG、PNG。<b>2. 一张照片里有好几道题？</b>点击「裁剪」，拖动边角框选第一题，点「再截一题」保存并继续。最后点「完成」。用上下按钮调整顺序。<b>3. 下载错题本</b>选择答题留白，放大预览后可点纸张查看细节。下载的 A4 文件只包含所选日期的题目。若手机打开 PDF 预览，可通过分享菜单存到文件。<b>照片保存在哪里？</b>只保存在此设备的当前浏览器。更换浏览器、清除网站数据或使用无痕模式可能导致记录丢失，请保留原图与 PDF。点击日期可补录，历史记录可回看。<b>用 iPad 怎么打开？</b>在 Safari 的共享菜单中选择「添加到主屏幕」，再从主屏幕打开拾题。建议先添加，再开始收集，并固定从同一个入口打开。<button class="secondary" id="offline">'+icon('download')+'下载离线版应用</button></div>');
+ $('offline').onclick=()=>download(new Blob([originalHTML],{type:'text/html;charset=utf-8'}),'拾题-离线版.html')
+};
+function imageOf(source){
+ return new Promise((resolve,reject)=>{
+  const img=new Image(),temporary=typeof source!=='string';
+  const url=temporary?URL.createObjectURL(source):source;
+  const release=()=>{if(temporary)URL.revokeObjectURL(url)};
+  img.onload=()=>{release();resolve(img)};
+  img.onerror=()=>{release();reject(Error('无法读取图片'))};
+  img.src=url
+ })
+}
+function canvas(w,h){const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c}
+function jpeg(c,q=.93){return new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(Error('图片处理失败')),'image/jpeg',q))}
+function fit(w,h,max){let s=Math.min(1,max/Math.max(w,h));return [w*s,h*s]}
+async function prepare(file){
+ let img=await imageOf(file),c=canvas(...fit(img.naturalWidth,img.naturalHeight,2800)),ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);
+ let item={blob:await jpeg(c,.945),rect:[0,0,1,1],angle:0,w:c.width,h:c.height};
+ item.thumb=await thumbnail(item,c);c.width=0;return item
+}
+function dims(it){return it.angle%2?[it.h,it.w]:[it.w,it.h]}
+function cropSize(it){let [w,h]=dims(it);return [w*it.rect[2],h*it.rect[3]]}
+function paint(ctx,source,it,x,y,w,h){
+ let [W,H]=dims(it),[a,b,r,s]=it.rect;
+ ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.translate(x,y);ctx.scale(w/r,h/s);ctx.translate(.5-a,.5-b);ctx.scale(1/W,1/H);ctx.rotate(it.angle*Math.PI/2);ctx.drawImage(source,-it.w/2,-it.h/2,it.w,it.h);ctx.restore()
+}
+async function thumbnail(it,source){let c=canvas(...fit(...cropSize(it),800));paint(c.getContext('2d'),source||await imageOf(it.blob),it,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.86)}
+async function add(files){
+ if(busy||!files.length||$('modal').open)return;
+ lock(true);let bad=0,n=items.length;
+ for(let i=0;i<files.length;i++){
+ $('choose').textContent='处理中 '+(i+1)+' / '+files.length;
+ try{items.push(await prepare(files[i]))}catch{bad++}
+ }
+ $('choose').innerHTML=icon('image')+'选择照片';lock(false);
+ if(items.length>n){refresh(true,n);if(!bad)toast('已添加 '+(items.length-n)+' 道错题')}
+ if(bad)toast(bad+' 张照片无法读取，请换用 JPG、PNG 或截图')
+}
+$('zone').onclick=e=>{if(!busy)(e.target.closest('#camera')?$('snap'):$('files')).click()};
+for(let id of ['files','snap'])$(id).onchange=e=>{add(Array.from(e.target.files));e.target.value=''};
+document.onpaste=e=>{if(e.clipboardData?.files.length)add([...e.clipboardData.files])};
+document.ondragover=e=>{e.preventDefault();$('zone').classList.add('over')};
+document.ondragleave=e=>{if(!e.relatedTarget)$('zone').classList.remove('over')};
+document.ondrop=e=>{e.preventDefault();$('zone').classList.remove('over');add([...e.dataTransfer.files])};
+$('clear').onclick=()=>confirmDelete(null);
+function refresh(persist=true,focus){
+ if(persist)save();let n=items.length;
+ $('count').textContent=n+' 题';$('empty').hidden=!!n;$('clear').hidden=!n;$('download').disabled=!n||busy;
+ $('zone').classList.toggle('compact',!!n);$('preview').classList.toggle('has',!!n);
+ $('list').replaceChildren();
+ items.forEach((it,i)=>{
+ let el=document.createElement('div');el.className='item';
+ el.innerHTML='<span class="num">'+pad(i+1)+'</span><button class="thumb" title="查看与裁剪"><img alt="错题 '+(i+1)+'"></button><div class="tools"><button class="sub">'+icon('crop')+'裁剪</button><button class="icon" title="上移" aria-label="上移">'+icon('up')+'</button><button class="icon" title="下移" aria-label="下移">'+icon('down')+'</button><button class="icon danger" title="删除" aria-label="删除">'+icon('trash')+'</button></div>';
+ el.querySelector('img').src=it.thumb;let [thumb,edit,up,down,del]=el.querySelectorAll('button');
+ thumb.onclick=edit.onclick=()=>editor(i);up.disabled=!i;down.disabled=i===n-1;
+ function move(j){[items[i],items[j]]=[items[j],items[i]];refresh(true,j)}
+ up.onclick=()=>move(i-1);down.onclick=()=>move(i+1);del.onclick=()=>confirmDelete(i);$('list').append(el)
+ });
+ layout(focus)
+}
+async function editor(index){
+ let src=items[index],img;try{img=await imageOf(src.blob)}catch{toast('读取原图失败');return}
+ let cur={...src,rect:[...src.rect]},drag=null;
+ show('裁剪第 '+(index+1)+' 题','<div class="editor"><canvas id="edit"></canvas></div><p class="instructions" id="hint">拖动四角调整范围，拖动框内移动选区</p><div class="editBtns"><button id="rotate">'+icon('rotate')+'旋转</button><button id="reset">'+icon('reset')+'全图</button><button id="extra">'+icon('copy')+'再截一题</button><button class="primary" id="done">完成</button></div>',true);
+ let c=$('edit'),g=c.getContext('2d');
+ function draw(){
+  let [w,h]=fit(...dims(cur),1800);c.width=Math.round(w);c.height=Math.round(h);w=c.width;h=c.height;
+  paint(g,img,{...cur,rect:[0,0,1,1]},0,0,w,h);
+  let [a,b,r,s]=cur.rect,x=a*w,y=b*h,X=x+r*w,Y=y+s*h,k=w/(c.getBoundingClientRect().width||w);
+  g.fillStyle='#0c221e88';g.beginPath();g.rect(0,0,w,h);g.rect(x,y,X-x,Y-y);g.fill('evenodd');
+  g.strokeStyle='#0b9069';g.lineWidth=k*2;g.strokeRect(x,y,X-x,Y-y);
+  for(let xx of [x,X])for(let yy of [y,Y]){g.beginPath();g.arc(xx,yy,7*k,0,Math.PI*2);g.fillStyle='white';g.fill();g.stroke()}
+ }
+ const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
+ function pos(e){let b=c.getBoundingClientRect();return [(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height,b.width,b.height]}
+ c.onpointerdown=e=>{
+  let [x,y,w,h]=pos(e),[a,b,r,s]=cur.rect;
+  let L=Math.abs(x-a)*w<26,R=Math.abs(x-a-r)*w<26,T=Math.abs(y-b)*h<26,B=Math.abs(y-b-s)*h<26;
+  if(L&&R){L=x<a+r/2;R=!L}if(T&&B){T=y<b+s/2;B=!T}
+  const move=!L&&!R&&!T&&!B&&x>a&&x<a+r&&y>b&&y<b+s;
+  drag={x,y,L,R,T,B,move,a,b,r,s};c.setPointerCapture(e.pointerId)
+ };
+ c.onpointermove=e=>{
+  if(!drag)return;
+  let {x,y,L,R,T,B,move,a,b,r,s}=drag,[u,v]=pos(e),dx=u-x,dy=v-y;
+  if(move)cur.rect=[clamp(a+dx,0,1-r),clamp(b+dy,0,1-s),r,s];
+  else if(L||R||T||B){
+    let l=L?clamp(a+dx,0,a+r-.035):a,t=T?clamp(b+dy,0,b+s-.035):b;
+    cur.rect=[l,t,(R?clamp(a+r+dx,a+.035,1):a+r)-l,(B?clamp(b+s+dy,b+.035,1):b+s)-t]
+  }else if(Math.abs(dx)>.035&&Math.abs(dy)>.035){
+    u=clamp(u,0,1);v=clamp(v,0,1);cur.rect=[Math.min(x,u),Math.min(y,v),Math.abs(x-u),Math.abs(y-v)]
+  }
+  draw()
+ };
+ c.onpointerup=c.onpointercancel=()=>drag=null;
+ $('rotate').onclick=()=>{let [x,y,w,h]=cur.rect;cur.rect=[1-y-h,x,h,w];cur.angle=(cur.angle+1)%4;draw()};
+ $('reset').onclick=()=>{cur.rect=[0,0,1,1];draw()};
+ let adding=false;
+ async function finish(again){
+  cur.thumb=await thumbnail(cur,img);
+  items.splice(index,adding?0:1,{...cur});refresh(true,index);
+  if(!again){closeModal();return}
+  adding=true;index++;$('modalTitle').textContent='裁剪第 '+(index+1)+' 题';$('hint').textContent='上一题已保存，继续框选下一题，关闭即可取消本次新增';cur.rect=[0,0,1,1];draw()
+ }
+ $('extra').onclick=()=>finish(true);$('done').onclick=()=>finish(false);draw()
+}
+function paginate(records,space){
+ let sheets=[[]],y=31;
+ records.forEach((it,i)=>{
+  let [w,h]=cropSize(it),maxHeight=243-space*8;
+  let height=Math.min(160*h/w,maxHeight),width=height*w/h;
+  let end=y+height+space*8+4;
+  if(end>279){sheets.push([]);y=31}
+  sheets.at(-1).push({i,x:32,y,w:width,h:height});y+=height+space*8+13
+ });
+ return sheets
+}
+function layout(focus){
+ pages=paginate(items,lines);
+ if(focus!=null)page=pages.findIndex(p=>p.some(q=>q.i===focus));page=Math.max(0,Math.min(page,pages.length-1));
+ for(let b of $('spaces').children)b.setAttribute('aria-pressed',Number(b.dataset.lines)===lines);
+ render()
+}
+$('spaces').onclick=e=>{let b=e.target.closest('button');if(b){lines=Number(b.dataset.lines);layout();if(items.length)save()}};
+async function drawSheet(idx,quality){
+ let factor=quality?9:3,c=canvas(210*factor,297*factor),g=c.getContext('2d');g.scale(factor,factor);
+ let ink='#243f36',accent='#176e55',gray='#62766d',faint='#ced9d4';
+ let group=pages[idx],day=key,space=lines,records=items.slice();
+ g.fillStyle='#fff';g.fillRect(0,0,210,297);
+ function txt(t,x,y,size,color,bold=false,align='left'){
+ g.fillStyle=color;g.font=(bold?'bold ':'')+size+'px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';g.textAlign=align;g.fillText(t,x,y)}
+ function rule(x,y,end,color,weight=.34,dash=[]){g.beginPath();g.setLineDash(dash);g.strokeStyle=color;g.lineWidth=weight;g.moveTo(x,y);g.lineTo(end,y);g.stroke();g.setLineDash([])}
+ g.fillStyle=accent;g.fillRect(16,13,2.1,8);txt('数学错题本',22,20,7.3,ink,true);
+ txt(day.replaceAll('-','.'),194,20,4.6,gray,false,'right');rule(16,25,194,accent,.45);
+ if(!records.length){
+  for(let i=0;i<2;i++){
+   let y=37+120*i;
+   txt('0'+(i+1),16,y+5,4.7,'#99aea4',true);
+   g.fillStyle='#f5f7f6';g.beginPath();if(g.roundRect)g.roundRect(31,y,163,51,2);else g.rect(31,y,163,51);g.fill();
+   g.strokeStyle='#c6d1cc';g.lineWidth=1.35;g.save();g.translate(105,y+18);g.scale(.65,.65);g.stroke(new Path2D(paths.image));g.restore();
+   for(let j=0;j<space;j++)rule(31,y+62+j*8,194,'#d2dad6',.55,[2,1.5])
+  }
+ }else for(let {i,x,y,w,h} of group){
+  let it=records[i];txt(pad(i+1),16,y+4.8,4.8,accent,true);
+  const small=quality?null:await imageOf(it.thumb).catch(()=>null);
+  if(small)g.drawImage(small,x,y,w,h);
+  else paint(g,await imageOf(it.blob),it,x,y,w,h);
+  for(let j=1;j<=space;j++)rule(32,y+h+j*8+2,194,'#b8c7bf',.29,[1.6,1.1])
+ }
+ rule(16,282,194,faint);txt('拾题  ·  数学',16,289,3.6,gray);txt((idx+1)+'  /  '+pages.length,194,289,3.7,gray,false,'right');return c
+}
+async function render(){
+ let token=++version;$('pager').hidden=pages.length<2;$('prev').disabled=page===0;$('next').disabled=page===pages.length-1;
+ const paper=$('paper'),status=$('pageStatus'),ctx=paper.getContext('2d');
+ status.textContent=items.length?(page+1)+' / '+pages.length:'示例';
+ paper.setAttribute('aria-busy','true');
+ try{
+  const sheet=await drawSheet(page,false);
+  if(token===version)ctx.drawImage(sheet,0,0);
+  sheet.width=0
+ }catch{
+  if(token===version){
+   ctx.clearRect(0,0,paper.width,paper.height);
+   status.textContent='加载失败';toast('小预览加载失败，请检查题图后再试')
+  }
+ }finally{if(token===version)paper.removeAttribute('aria-busy')}
+}
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
+$('paper').onclick=$('expand').onclick=()=>{
+ show(items.length?'错题本预览':'排版示例','<div class="viewer" id="viewer"><canvas class="sheet" id="full"></canvas></div><div class="viewerBtns"><button id="back" class="icon" aria-label="上一页">'+icon('left')+'</button><span id="pageno"></span><button id="forward" class="icon" aria-label="下一页">'+icon('right')+'</button><button id="zoom">'+icon('expand')+'放大</button><button id="get" class="primary">下载 PDF</button></div>',true);
+ $('get').hidden=!items.length;$('get').onclick=()=>{closeModal();exportPdf()};
+ $('zoom').onclick=$('full').onclick=()=>{let big=$('viewer').classList.toggle('zoom');$('zoom').innerHTML=icon('expand')+(big?'缩小':'放大')};
+ async function update(){
+  let p=page,full=$('full');$('pageno').textContent=(page+1)+' / '+pages.length;$('back').disabled=!page;$('forward').disabled=page===pages.length-1;
+  $('viewer').scrollTo(0,0);let c=await drawSheet(page,true);
+  if(p===page){full.width=c.width;full.height=c.height;full.getContext('2d').drawImage(c,0,0)}c.width=0
+ }
+ $('back').onclick=()=>{page--;update();render()};$('forward').onclick=()=>{page++;update();render()};update()
+};
+// Each page is a high-resolution JPEG. Offsets refer to byte positions in the final PDF.
+function makePdf(images){
+ let parts=[],offset=[0],size=0,encoder=new TextEncoder();
+ function put(x){if(typeof x==='string')x=encoder.encode(x);parts.push(x);size+=x.size??x.length}
+ function obj(n,s){offset[n]=size;put(n+' 0 obj\n'+s+'\n')}
+ put('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>\nendobj');
+ obj(2,'<< /Type /Pages /Count '+images.length+' /Kids ['+images.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>\nendobj');
+ images.forEach(({blob,w,h},i)=>{
+  let n=3+i*3,cmd='q\n595.276 0 0 841.890 0 0 cm\n/Im0 Do\nQ\n';
+  obj(n,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.890] /Resources << /XObject << /Im0 '+(n+1)+' 0 R >> >> /Contents '+(n+2)+' 0 R >>\nendobj');
+  obj(n+1,'<< /Type /XObject /Subtype /Image /Width '+w+' /Height '+h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+blob.size+' >>\nstream');put(blob);put('\nendstream\nendobj\n');
+  obj(n+2,'<< /Length '+cmd.length+' >>\nstream\n'+cmd+'endstream\nendobj')
+ });
+ let pos=size;put('xref\n0 '+offset.length+'\n0000000000 65535 f \n');for(let n of offset.slice(1))put(String(n).padStart(10,'0')+' 00000 n \n');
+ put('trailer\n<< /Size '+offset.length+' /Root 1 0 R >>\nstartxref\n'+pos+'\n%%EOF\n');return new Blob(parts,{type:'application/pdf'})
+}
+function download(blob,name){
+ let a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),120000)
+}
+async function exportPdf(){
+ if(!items.length||busy)return;lock(true);
+ try{
+ let images=[];
+ for(let i=0;i<pages.length;i++){
+  $('download').textContent='正在生成 '+(i+1)+' / '+pages.length;
+  let c=await drawSheet(i,true);images.push({blob:await jpeg(c,.94),w:c.width,h:c.height});c.width=0
+ }
+ download(makePdf(images),'数学错题本_'+key+'.pdf');toast('PDF 已生成，共 '+images.length+' 页')
+ }catch{toast('生成失败，请检查照片或减少图片后重试')}
+ finally{lock(false);$('download').innerHTML=icon('download')+'下载 PDF'}
+}
+$('download').onclick=exportPdf;
+function rollover(){
+ const day=today();
+ if(day===lastDay||busy||$('modal').open)return;
+ const follow=key===lastDay;lastDay=day;
+ if(follow)switchDay(day);else $('heading').textContent=key===day?'今日错题':'当日错题'
+}
+window.addEventListener('focus',rollover);setInterval(rollover,30000);
+async function init(){lock(true);try{db=await openDB()}catch{storageWarning()}lock(false);await switchDay(key)}
+init();
+</script></body></html>
